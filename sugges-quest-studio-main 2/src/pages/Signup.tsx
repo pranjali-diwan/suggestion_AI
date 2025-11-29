@@ -10,13 +10,13 @@ import { useToast } from "@/hooks/use-toast";
 import { userDB } from "@/lib/database";
 
 const departments = [
-  "Technology",
-  "Operations",
-  "Customer Success",
+  "Production",
+  "Maintenance",
+  "Quality Control",
   "HR",
-  "Marketing",
-  "Sales",
-  "Finance",
+  "Safety",
+  "Customer Service",
+  "Store",
   "Administration",
   "Other"
 ];

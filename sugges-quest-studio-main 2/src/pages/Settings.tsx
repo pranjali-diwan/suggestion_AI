@@ -111,13 +111,14 @@ export default function Settings() {
                   <SelectValue />
                 </SelectTrigger>
                 <SelectContent>
-                  <SelectItem value="Technology">Technology</SelectItem>
-                  <SelectItem value="Operations">Operations</SelectItem>
-                  <SelectItem value="Customer Success">Customer Success</SelectItem>
+                  <SelectItem value="Production">Production</SelectItem>
+                  <SelectItem value="Maintenance">Maintenance</SelectItem>
+                  <SelectItem value="Quality Control">Quality Control</SelectItem>
                   <SelectItem value="HR">HR</SelectItem>
-                  <SelectItem value="Marketing">Marketing</SelectItem>
-                  <SelectItem value="Sales">Sales</SelectItem>
-                  <SelectItem value="Finance">Finance</SelectItem>
+                  <SelectItem value="Safety">Safety</SelectItem>
+                  <SelectItem value="Customer Service">Customer Service</SelectItem>
+                  <SelectItem value="Store">Store</SelectItem>
+                  <SelectItem value="Administration">Administration</SelectItem>
                 </SelectContent>
               </Select>
             </div>
